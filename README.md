@@ -2,7 +2,7 @@
 
 **Free, local-first macOS clipboard history shelf, screenshot & annotation tool, menu bar manager, and built-in read-only MCP server.**
 
-[Official Website](https://pastecove.fuzonga.com/) · [简体中文](README.zh-CN.md) · [Local MCP Guide](MCP.md) · [FAQ](https://pastecove.fuzonga.com/faq) · [Comparisons](https://pastecove.fuzonga.com/compare/)
+[Official Website](https://pastecove.fuzonga.com/) · [简体中文](README.zh-CN.md) · [Local MCP Page](https://pastecove.fuzonga.com/mcp) · [FAQ](https://pastecove.fuzonga.com/faq) · [Comparisons](https://pastecove.fuzonga.com/compare/)
 
 > Everything you copied. One keystroke away.  
 > Press `⌥C` to open a clipboard shelf from the top of your Mac screen—preview screenshots, find earlier links, pin captures, hide cluttered menu bar icons, and optionally expose read-only history & OCR to Codex or Claude Code via local MCP.
@@ -33,7 +33,7 @@
 
 ## Built-in Local MCP Server
 
-Pastecove ships a native macOS local MCP helper inside the app bundle. See [MCP.md](MCP.md) for full details.
+Pastecove ships a native macOS local MCP helper inside the app bundle. See the [official Local MCP page](https://pastecove.fuzonga.com/mcp) or [MCP.md](MCP.md) for full details and tutorial videos.
 
 1. Open **Pastecove → Settings → Clipboard → MCP** and enable local MCP access.
 2. Click **Copy setup prompt** and paste it into Codex, Claude Code, or your trusted MCP client—or configure it manually:

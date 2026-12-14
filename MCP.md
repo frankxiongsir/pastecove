@@ -2,6 +2,7 @@
 
 Pastecove (`v0.3.0+`, macOS 14+) includes an optional, built-in **local read-only MCP (Model Context Protocol) server** so trusted AI coding assistants and local MCP clients (such as **Codex**, **Claude Code**, **WorkBuddy**, and Cursor) can search your Mac clipboard history, screenshot OCR text, pinned items, and text snippets.
 
+- **Official MCP Page:** [https://pastecove.fuzonga.com/mcp](https://pastecove.fuzonga.com/mcp) ([中文页](https://pastecove.fuzonga.com/zh/mcp))
 - **Official Website:** [https://pastecove.fuzonga.com/](https://pastecove.fuzonga.com/)
 - **Transport:** Local `stdio` (no network access, no listening TCP port)
 - **Permissions:** Strictly **read-only** (7 read-only tools — cannot write, edit, or delete data)

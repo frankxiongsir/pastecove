@@ -2,7 +2,7 @@
 
 **免费、本地优先的 macOS 顶栏剪贴板历史货架、截图标注工具、菜单栏管理与本地只读 MCP 服务。**
 
-[中文官网](https://pastecove.fuzonga.com/zh/) · [English README](README.md) · [本地 MCP 接入指南](MCP.md) · [常见问题](https://pastecove.fuzonga.com/zh/faq) · [竞品对比](https://pastecove.fuzonga.com/zh/compare/)
+[中文官网](https://pastecove.fuzonga.com/zh/) · [English README](README.md) · [本地 MCP 专题页](https://pastecove.fuzonga.com/zh/mcp) · [常见问题](https://pastecove.fuzonga.com/zh/faq) · [竞品对比](https://pastecove.fuzonga.com/zh/compare/)
 
 > 复制过的，按一下就回来。  
 > 按 `⌥C` 从屏幕顶部呼出剪贴板货架——找回之前复制的链接、预览截图、截图直接改字、贴图、隐藏菜单栏图标，并可通过内置本地只读 MCP 让 Codex / Claude Code 直接检索剪贴板历史与截图 OCR。
