@@ -41,4 +41,5 @@
 ## 定制咨询与支持
 
 - 个人与团队如需按使用习惯定制配置包（`.pastecoveconfig`）或专属工作流，请发邮件至 `pastecove@fuzonga.com`
+- 日常交流与更新动态：X（[@A_Xlove](https://x.com/A_Xlove)）
 - 支持页：[https://pastecove.fuzonga.com/zh/support](https://pastecove.fuzonga.com/zh/support) · 隐私政策：[https://pastecove.fuzonga.com/zh/privacy](https://pastecove.fuzonga.com/zh/privacy)

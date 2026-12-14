@@ -73,6 +73,6 @@ Full side-by-side comparisons checked against official product websites:
 
 - **Interface languages:** English, Simplified Chinese (`简体中文`), Japanese (`日本語`), German (`Deutsch`)
 - **Privacy:** Local storage on your Mac, no account required, no cloud sync, no in-app telemetry. See [Privacy Policy](https://pastecove.fuzonga.com/privacy).
-- **Custom Setup & Support:** Need tailored workflows or team configuration packs (`.pastecoveconfig`)? Contact `pastecove@fuzonga.com` or visit [Support](https://pastecove.fuzonga.com/support).
+- **Custom Setup & Support:** Need tailored workflows or team configuration packs (`.pastecoveconfig`)? Contact `pastecove@fuzonga.com`, follow updates on X ([@A_Xlove](https://x.com/A_Xlove)), or visit [Support](https://pastecove.fuzonga.com/support).
 
 *This repository is the public home, documentation, and MCP directory entry for Pastecove.*
