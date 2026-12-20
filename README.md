@@ -11,12 +11,12 @@
 
 ## Download
 
-- **Latest version:** `v0.3.1` (requires **macOS 14 Sonoma or later**, Apple Silicon & Intel)
-- **Price:** **100% Free** — every feature included, no account, no subscription, no in-app analytics
+- **Latest version:** `v0.3.4` (requires **macOS 14 Sonoma or later**, Apple Silicon & Intel)
+- **Price:** **Free for a limited time** — every feature included, no account, no subscription, no in-app analytics
 - **Direct download:** [https://pastecove.fuzonga.com/](https://pastecove.fuzonga.com/)
-  - [Apple Silicon DMG](https://pastecove.fuzonga.com/downloads/Pastecove-0.3.1-arm64.dmg)
-  - [Intel DMG](https://pastecove.fuzonga.com/downloads/Pastecove-0.3.1-x86_64.dmg)
-- *First launch note:* Builds are currently self-signed (not notarized by Apple). See the [FAQ](https://pastecove.fuzonga.com/faq) for macOS 14/15 first-launch steps and SHA-256 checksums.
+  - [Apple Silicon DMG](https://pastecove.fuzonga.com/downloads/Pastecove-0.3.4-arm64.dmg) (4.6 MB)
+  - [Intel DMG](https://pastecove.fuzonga.com/downloads/Pastecove-0.3.4-x86_64.dmg) (4.9 MB)
+- **Security & signing:** Signed with **Developer ID** and **notarized by Apple**. See the [FAQ](https://pastecove.fuzonga.com/faq) for install details and permissions.
 
 ---
 

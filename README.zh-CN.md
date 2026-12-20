@@ -11,12 +11,12 @@
 
 ## 下载
 
-- **最新版本**：`v0.3.1`（要求 **macOS 14 Sonoma 及以上**，支持 Apple 芯片与 Intel）
-- **价格**：**全部功能免费**，无需注册账号、无订阅、无 App 内统计上报
+- **最新版本**：`v0.3.4`（要求 **macOS 14 Sonoma 及以上**，支持 Apple 芯片与 Intel）
+- **价格**：**限时免费**，无需注册账号、无订阅、无 App 内统计上报
 - **官网下载**：[https://pastecove.fuzonga.com/zh/](https://pastecove.fuzonga.com/zh/)
-  - [Apple 芯片版 DMG](https://pastecove.fuzonga.com/downloads/Pastecove-0.3.1-arm64.dmg)
-  - [Intel 芯片版 DMG](https://pastecove.fuzonga.com/downloads/Pastecove-0.3.1-x86_64.dmg)
-- *首次打开说明*：当前版本采用自签名（尚未经过 Apple 公证），首次打开步骤与 SHA-256 校验码见 [中文 FAQ](https://pastecove.fuzonga.com/zh/faq)。
+  - [Apple 芯片版 DMG](https://pastecove.fuzonga.com/downloads/Pastecove-0.3.4-arm64.dmg)（4.6 MB）
+  - [Intel 芯片版 DMG](https://pastecove.fuzonga.com/downloads/Pastecove-0.3.4-x86_64.dmg)（4.9 MB）
+- **签名与安全**：已通过 **Developer ID 签名与 Apple 公证（Notarized）**，双击即可安装。权限说明见 [中文 FAQ](https://pastecove.fuzonga.com/zh/faq)。
 
 ---
 

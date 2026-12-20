@@ -12,7 +12,7 @@ Pastecove (`v0.3.0+`, macOS 14+) includes an optional, built-in **local read-onl
 
 ## Quick Setup
 
-1. Install [Pastecove](https://pastecove.fuzonga.com/) (`v0.3.1+`) into `/Applications/Pastecove.app`.
+1. Install [Pastecove](https://pastecove.fuzonga.com/) (`v0.3.4`, signed with Developer ID and notarized by Apple) into `/Applications/Pastecove.app`.
 2. Open **Pastecove → Settings → Clipboard → MCP** and toggle local MCP **On**.
 3. Click **Copy setup prompt** and paste it directly into Codex, Claude Code, or your MCP client.
 
